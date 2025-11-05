@@ -24,6 +24,12 @@ const galleryImages = [
   PlaceHolderImages.find(p => p.id === 'service-bike')!,
 ];
 
+const personImage = {
+  imageUrl: "https://picsum.photos/seed/person/600/800",
+  description: "A professional car detailer standing in a workshop.",
+  imageHint: "car detailer person",
+};
+
 export default function AboutPage() {
   return (
     <div className="container py-16 lg:py-24">
@@ -35,6 +41,15 @@ export default function AboutPage() {
       </div>
 
       <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="relative aspect-[3/4] rounded-lg overflow-hidden shadow-lg">
+            <Image
+                src={personImage.imageUrl}
+                alt={personImage.description}
+                data-ai-hint={personImage.imageHint}
+                fill
+                className="object-cover"
+            />
+        </div>
         <div className="prose prose-invert lg:prose-xl max-w-none">
           <p>
             At MM Car Wizards, we deliver professional detailing services for both cars and bikes. With years of experience and certified detailing experts, we ensure a showroom finish every time. From daily drivers to premium machines, we provide care that matches your passion.
@@ -43,11 +58,13 @@ export default function AboutPage() {
             Our mission is simple: to provide an unparalleled level of quality and service. We believe every vehicle deserves to look its absolute best, and our team is dedicated to achieving that through meticulous workmanship and the use of industry-leading products.
           </p>
         </div>
-        <div>
+      </div>
+
+       <div className="mt-16 lg:mt-24">
           <Card className="bg-card">
             <CardContent className="p-8">
-              <h3 className="font-headline text-2xl font-bold mb-6 text-primary">Why Choose Us?</h3>
-              <ul className="space-y-4">
+              <h3 className="font-headline text-2xl font-bold mb-6 text-primary text-center">Why Choose Us?</h3>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {whyChooseUs.map((item, index) => (
                   <li key={index} className="flex items-center">
                     <CheckCircle className="h-6 w-6 text-primary mr-4" />
@@ -58,7 +75,6 @@ export default function AboutPage() {
             </CardContent>
           </Card>
         </div>
-      </div>
 
       <div className="mt-16 lg:mt-24">
         <div className="text-center mb-12">

@@ -1,10 +1,19 @@
+'use client';
+
 import Link from "next/link";
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 export function Logo({ className }: { className?: string }) {
   return (
-    <Link href="/" className={cn("font-headline text-2xl font-bold text-primary", className)}>
-      MM CAR WIZARDS
+    <Link href="/" className={cn("flex items-center", className)}>
+      <Image 
+        src="/logo.png" 
+        alt="MM CAR WIZARDS Logo" 
+        width={180} 
+        height={100}
+        className="w-auto h-auto"
+      />
     </Link>
   );
 }
