@@ -45,7 +45,7 @@
     {
       "id": "about-staff",
       "description": "A team of professional detailers in uniform, smiling.",
-      "imageUrl": "https://images.unsplash.com/photo-1761044416177-47795ba90632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtZWNoYW5pYyUyMHRlYW18ZW58MHx8fHwxNzYyMzQ1MzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1761044416177-47795ba90632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtZWNoYW5pYyUyMHRlYW18ZW58MHx8fHwxNzYyMzQ1MzI1fDA&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "mechanic team"
     },
     {
@@ -57,44 +57,104 @@
     {
       "id": "gallery-car-1-after",
       "description": "The same red car, now sparkling and glossy after detailing.",
-      "imageUrl": "https://images.unsplash.com/photo-1723155016442-f6d4a70ce407?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaGlueSUyMGNhcnxlbnwwfHx8fDE3NjIyOTU1ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1723155016442-f6d4a70ce407?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaGlueSUyMGNhcnxlbnwwfHx8fDE3NjIyOTU1ODZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "shiny car"
     },
     {
       "id": "gallery-bike-1-before",
       "description": "A motorcycle with a faded paint job.",
-      "imageUrl": "https://images.unsplash.com/photo-1655229048877-149c557dfba9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvbGQlMjBtb3RvcmN5Y2xlfGVufDB8fHx8MTc2MjM0NTMyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1655229048877-149c557dfba9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvbGQlMjBtb3RvcmN5Y2xlfGVufDB8fHx8MTc2MjM0NTMyNXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "old motorcycle"
     },
     {
       "id": "gallery-bike-1-after",
       "description": "The same motorcycle with a vibrant, polished finish.",
-      "imageUrl": "https://images.unsplash.com/photo-1758405170507-16bf7adec7b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjdXN0b20lMjBtb3RvcmN5Y2xlfGVufDB8fHx8MTc2MjM0NTMyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1758405170507-16bf7adec7b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjdXN0b20lMjBtb3RvcmN5Y2xlfGVufDB8fHx8MTc2MjM0NTMyNXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "custom motorcycle"
     },
     {
       "id": "gallery-car-2",
       "description": "A white sports car looking pristine.",
-      "imageUrl": "https://images.unsplash.com/photo-1609364217880-b2c05177dc6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2hpdGUlMjBzcG9ydHNjYXJ8ZW58MHx8fHwxNzYyMzQ1MzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1609364217880-b2c05177dc6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2hpdGUlMjBzcG9ydHNjYXJ8ZW58MHx8fHwxNzYyMzQ1MzI1fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "white sportscar"
     },
     {
       "id": "gallery-bike-2",
       "description": "A cruiser motorcycle detailed to perfection.",
-      "imageUrl": "https://images.unsplash.com/photo-1648300116097-d7f85e8aaafe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjcnVpc2VyJTIwbW90b3JjeWNsZXxlbnwwfHx8fDE3NjIyMjkxNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1648300116097-d7f85e8aaafe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjcnVpc2VyJTIwbW90b3JjeWNsZXxlbnwwfHx8fDE3NjIyMjkxNjN8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "cruiser motorcycle"
     },
     {
       "id": "warranty-card",
       "description": "A sample of the digital warranty card on a smartphone screen.",
-      "imageUrl": "https://images.unsplash.com/photo-1758551652244-45a6889b9451?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkaWdpdGFsJTIwY2FyZHxlbnwwfHx8fDE3NjIzNDUzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1758551652244-45a6889b9451?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkaWdpdGFsJTIwY2FyZHxlbnwwfHx8fDE3NjIzNDUzMjV8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "digital card"
     },
     {
       "id": "qr-code",
       "description": "A QR code for warranty verification.",
-      "imageUrl": "https://images.unsplash.com/photo-1600147131759-880e94a6185f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxxciUyMGNvZGV8ZW58MHx8fHwxNzYyMjUzOTk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600147131759-880e94a6185f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxxciUyMGNvZGV8ZW58MHx8fHwxNzYyMjUzOTk4fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "qr code"
+    },
+    {
+      "id": "ppf-process-1",
+      "description": "Car being washed thoroughly before PPF application.",
+      "imageUrl": "https://images.unsplash.com/photo-1607860108855-64acf2078ed9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXIlMjB3YXNofGVufDB8fHx8MTc2MjIzNDY1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car wash"
+    },
+    {
+      "id": "ppf-process-2",
+      "description": "Technician carefully applying PPF to a car door.",
+      "imageUrl": "https://images.unsplash.com/photo-1708805282683-50a060eba80f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXIlMjBkZXRhaWxpbmd8ZW58MHx8fHwxNzYyMjQ2MDUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car detailing"
+    },
+    {
+      "id": "ceramic-process-1",
+      "description": "Paint correction being performed with a polisher before ceramic coating.",
+      "imageUrl": "https://images.unsplash.com/photo-1708805282695-ef186db20192?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBwb2xpc2hpbmd8ZW58MHx8fHwxNzYyMjk1NTg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car polishing"
+    },
+    {
+      "id": "ceramic-process-2",
+      "description": "Applicator pad spreading ceramic coating on a car panel.",
+      "imageUrl": "https://images.unsplash.com/photo-1711513503774-33bf1bfcfade?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjZXJhbWljJTIwY29hdGluZ3xlbnwwfHx8fDE3NjIzNDc2MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ceramic coating"
+    },
+    {
+      "id": "interior-process-1",
+      "description": "Deep vacuuming of car seats and carpets.",
+      "imageUrl": "https://images.unsplash.com/photo-1562003499-c471615d2f3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXIlMjB2YWN1dW18ZW58MHx8fHwxNzYyMzQ3NjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car vacuum"
+    },
+    {
+      "id": "interior-process-2",
+      "description": "Steam cleaning machine being used on car upholstery.",
+      "imageUrl": "https://images.unsplash.com/photo-1610817186378-e756a99b96ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdGVhbSUyMGNsZWFuaW5nfGVufDB8fHx8MTc2MjM0NzYzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "steam cleaning"
+    },
+    {
+      "id": "headlight-process-1",
+      "description": "Sanding a hazy headlight to remove oxidation.",
+      "imageUrl": "https://images.unsplash.com/photo-1591278169792-6f1cbf1d2762?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoZWFkbGlnaHQlMjByZXN0b3JhdGlvbnxlbnwwfHx8fDE3NjIzNDc2MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headlight restoration"
+    },
+    {
+      "id": "headlight-process-2",
+      "description": "Polished, crystal clear headlight after restoration.",
+      "imageUrl": "https://images.unsplash.com/photo-1632788008517-6cfa74f25ddc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjbGVhciUyMGhlYWRsaWdodHxlbnwwfHx8fDE3NjIzNDc2MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clear headlight"
+    },
+    {
+      "id": "graphics-process-1",
+      "description": "Designing custom vehicle graphics on a computer.",
+      "imageUrl": "https://images.unsplash.com/photo-1626785774625-ddcddc3445e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxncmFwaGljJTIwZGVzaWdufGVufDB8fHx8MTc2MjMxNDE1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "graphic design"
+    },
+    {
+      "id": "graphics-process-2",
+      "description": "Applying a large vinyl decal to the side of a van.",
+      "imageUrl": "https://images.unsplash.com/photo-1589322448752-5c05f2e9ca21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dmlueWwlMjB3cmFwfGVufDB8fHx8MTc2MjM0NzYzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vinyl wrap"
     }
   ]
 }
