@@ -18,7 +18,17 @@ export const SOCIAL_LINKS = {
 export const NAV_LINKS = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About Us' },
-  { href: '/services', label: 'Services' },
+  { 
+    href: '/services', 
+    label: 'Services',
+    children: [
+      { href: '/services/paint-protection-film', label: 'Paint Protection Film (PPF)' },
+      { href: '/services/ceramic-coating', label: 'Ceramic Coating' },
+      { href: '/services/interior-deep-cleaning', label: 'Interior Deep Cleaning' },
+      { href: '/services/headlight-restoration-wash-packages', label: 'Headlight Restoration & Wash' },
+      { href: '/services/custom-graphics', label: 'Custom Graphics' },
+    ]
+  },
   { href: '/gallery', label: 'Gallery' },
   { href: '/pricing', label: 'Offers & Pricing' },
   { href: '/warranty', label: 'Warranty' },
