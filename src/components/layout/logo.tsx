@@ -12,7 +12,8 @@ export function Logo({ className }: { className?: string }) {
         alt="MM CAR WIZARDS Logo" 
         width={180} 
         height={100}
-        className="w-auto h-auto"
+        className="w-40 h-auto"
+        priority
       />
     </Link>
   );

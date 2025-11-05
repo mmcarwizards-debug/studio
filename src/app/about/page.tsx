@@ -51,6 +51,7 @@ export default function AboutPage() {
             />
         </div>
         <div className="prose prose-invert lg:prose-xl max-w-none">
+          <h2 className="font-headline text-2xl font-bold text-primary">Driven by Passion, Defined by Quality</h2>
           <p>
             At MM Car Wizards, we deliver professional detailing services for both cars and bikes. With years of experience and certified detailing experts, we ensure a showroom finish every time. From daily drivers to premium machines, we provide care that matches your passion.
           </p>
