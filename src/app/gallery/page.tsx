@@ -1,13 +1,13 @@
+'use client';
+
 import Image from "next/image";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { BeforeAfterSlider } from "@/components/before-after-slider";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
-import type { Metadata } from 'next';
-
-export const metadata: Metadata = {
-  title: 'Gallery',
-  description: 'View our gallery of completed projects. See the stunning transformations of cars and bikes with our premium detailing services.',
-};
+import { PlaceHolderImages, type ImagePlaceholder } from "@/lib/placeholder-images";
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Upload } from "lucide-react";
 
 const carGallery = {
   beforeAfter: [
@@ -38,6 +38,16 @@ const bikeGallery = {
 };
 
 export default function GalleryPage() {
+  const [selectedImage, setSelectedImage] = useState<ImagePlaceholder | null>(null);
+
+  const handleImageClick = (image: ImagePlaceholder) => {
+    setSelectedImage(image);
+  };
+
+  const handleCloseDialog = () => {
+    setSelectedImage(null);
+  };
+
   return (
     <div className="container py-16 lg:py-24">
       <div className="text-center">
@@ -45,6 +55,11 @@ export default function GalleryPage() {
         <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
           The proof is in the polish. Explore our gallery of transformations.
         </p>
+        <div className="mt-8">
+            <Button>
+                <Upload className="mr-2 h-4 w-4" /> Upload Media
+            </Button>
+        </div>
       </div>
 
       <Tabs defaultValue="cars" className="mt-12 w-full">
@@ -64,7 +79,7 @@ export default function GalleryPage() {
             ))}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {carGallery.grid.map((image, index) => (
-                <div key={index} className="relative aspect-video rounded-lg overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:shadow-primary/30">
+                <div key={index} className="relative aspect-video rounded-lg overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:shadow-primary/30 cursor-pointer" onClick={() => handleImageClick(image)}>
                   <Image
                     src={image.imageUrl}
                     alt={image.description}
@@ -90,7 +105,7 @@ export default function GalleryPage() {
             ))}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {bikeGallery.grid.map((image, index) => (
-                <div key={index} className="relative aspect-video rounded-lg overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:shadow-primary/30">
+                <div key={index} className="relative aspect-video rounded-lg overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:shadow-primary/30 cursor-pointer" onClick={() => handleImageClick(image)}>
                   <Image
                     src={image.imageUrl}
                     alt={image.description}
@@ -105,6 +120,32 @@ export default function GalleryPage() {
           </div>
         </TabsContent>
       </Tabs>
+       {selectedImage && (
+        <Dialog open={!!selectedImage} onOpenChange={(open) => !open && handleCloseDialog()}>
+          <DialogContent className="max-w-4xl h-[80vh] flex flex-col md:flex-row p-0">
+            <div className="w-full md:w-2/3 h-1/2 md:h-full relative">
+              <Image
+                src={selectedImage.imageUrl}
+                alt={selectedImage.description}
+                fill
+                className="object-contain rounded-l-lg"
+              />
+            </div>
+            <div className="w-full md:w-1/3 p-6 flex flex-col justify-center space-y-4 overflow-y-auto">
+              <DialogHeader>
+                <DialogTitle className="text-2xl font-headline">{selectedImage.imageHint}</DialogTitle>
+                <DialogDescription className="text-base text-muted-foreground">
+                  {selectedImage.description}
+                </DialogDescription>
+              </DialogHeader>
+              <div>
+                <h3 className="font-bold text-primary">Instructions</h3>
+                <p className="text-sm text-muted-foreground">This is an example instruction for this image.</p>
+              </div>
+            </div>
+          </DialogContent>
+        </Dialog>
+      )}
     </div>
   );
 }

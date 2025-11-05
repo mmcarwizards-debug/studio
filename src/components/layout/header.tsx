@@ -10,6 +10,7 @@ import { NAV_LINKS, CONTACT_INFO } from "@/lib/constants";
 import { Button } from "@/components/ui/button";
 import { Logo } from "./logo";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { ThemeToggleButton } from "../theme-toggle-button";
 
 export function Header() {
   const pathname = usePathname();
@@ -36,6 +37,7 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-4">
+          <ThemeToggleButton />
           <Button asChild className="hidden sm:inline-flex">
             <Link href={`https://wa.me/${CONTACT_INFO.whatsapp}`} target="_blank">Book Your Slot Now</Link>
           </Button>
