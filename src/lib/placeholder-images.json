@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-main",
+      "description": "A luxury black car being detailed, with water splashing over it in a dark studio.",
+      "imageUrl": "https://images.unsplash.com/photo-1645492693393-7c92e2ae4af9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsdXh1cnklMjBjYXIlMjBkYXJrfGVufDB8fHx8MTc2MjM0NTMyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury car dark"
+    },
+    {
+      "id": "service-ppf",
+      "description": "Close-up of a hand applying paint protection film to a car's hood.",
+      "imageUrl": "https://images.unsplash.com/photo-1618390663742-79576b70fbaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXIlMjB3cmFwfGVufDB8fHx8MTc2MjI4MjM3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car wrap"
+    },
+    {
+      "id": "service-ceramic",
+      "description": "A shiny black car with water beading on its surface, showing the hydrophobic effect of ceramic coating.",
+      "imageUrl": "https://images.unsplash.com/photo-1541747277704-ef7fb8e1a31c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYXIlMjByYWlufGVufDB8fHx8MTc2MjM0NTMyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car rain"
+    },
+    {
+      "id": "service-interior",
+      "description": "Pristine and clean interior of a luxury car, focusing on the dashboard and leather seats.",
+      "imageUrl": "https://images.unsplash.com/photo-1471174617910-3e9c04f58ff5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYXIlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjIyODM0MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car interior"
+    },
+    {
+      "id": "service-bike",
+      "description": "A sleek sports bike gleaming under studio lights after being detailed.",
+      "imageUrl": "https://images.unsplash.com/photo-1607091083993-63639a93531e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3RvcmN5Y2xlJTIwc3R1ZGlvfGVufDB8fHx8MTc2MjM0NTMyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "motorcycle studio"
+    },
+    {
+      "id": "offer-banner",
+      "description": "Abstract background with black and gold patterns.",
+      "imageUrl": "https://images.unsplash.com/photo-1625014772222-588897c0798b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGdvbGQlMjBibGFja3xlbnwwfHx8fDE3NjIzNDUzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract gold black"
+    },
+    {
+      "id": "about-studio",
+      "description": "Wide shot of the MM Car Wizards detailing studio, clean and well-lit.",
+      "imageUrl": "https://images.unsplash.com/photo-1637640125496-31852f042a60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXIlMjB3b3Jrc2hvcHxlbnwwfHx8fDE3NjIzMjczMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car workshop"
+    },
+    {
+      "id": "about-staff",
+      "description": "A team of professional detailers in uniform, smiling.",
+      "imageUrl": "https://images.unsplash.com/photo-1761044416177-47795ba90632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtZWNoYW5pYyUyMHRlYW18ZW58MHx8fHwxNzYyMzQ1MzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mechanic team"
+    },
+    {
+      "id": "gallery-car-1-before",
+      "description": "A dusty and dull red car before detailing.",
+      "imageUrl": "https://images.unsplash.com/photo-1636225328330-7fb7184ca3ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkaXJ0eSUyMGNhcnxlbnwwfHx8fDE3NjIyNTUxMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dirty car"
+    },
+    {
+      "id": "gallery-car-1-after",
+      "description": "The same red car, now sparkling and glossy after detailing.",
+      "imageUrl": "https://images.unsplash.com/photo-1723155016442-f6d4a70ce407?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaGlueSUyMGNhcnxlbnwwfHx8fDE3NjIyOTU1ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shiny car"
+    },
+    {
+      "id": "gallery-bike-1-before",
+      "description": "A motorcycle with a faded paint job.",
+      "imageUrl": "https://images.unsplash.com/photo-1655229048877-149c557dfba9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvbGQlMjBtb3RvcmN5Y2xlfGVufDB8fHx8MTc2MjM0NTMyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "old motorcycle"
+    },
+    {
+      "id": "gallery-bike-1-after",
+      "description": "The same motorcycle with a vibrant, polished finish.",
+      "imageUrl": "https://images.unsplash.com/photo-1758405170507-16bf7adec7b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjdXN0b20lMjBtb3RvcmN5Y2xlfGVufDB8fHx8MTc2MjM0NTMyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "custom motorcycle"
+    },
+    {
+      "id": "gallery-car-2",
+      "description": "A white sports car looking pristine.",
+      "imageUrl": "https://images.unsplash.com/photo-1609364217880-b2c05177dc6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2hpdGUlMjBzcG9ydHNjYXJ8ZW58MHx8fHwxNzYyMzQ1MzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white sportscar"
+    },
+    {
+      "id": "gallery-bike-2",
+      "description": "A cruiser motorcycle detailed to perfection.",
+      "imageUrl": "https://images.unsplash.com/photo-1648300116097-d7f85e8aaafe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjcnVpc2VyJTIwbW90b3JjeWNsZXxlbnwwfHx8fDE3NjIyMjkxNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cruiser motorcycle"
+    },
+    {
+      "id": "warranty-card",
+      "description": "A sample of the digital warranty card on a smartphone screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1758551652244-45a6889b9451?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkaWdpdGFsJTIwY2FyZHxlbnwwfHx8fDE3NjIzNDUzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital card"
+    },
+    {
+      "id": "qr-code",
+      "description": "A QR code for warranty verification.",
+      "imageUrl": "https://images.unsplash.com/photo-1600147131759-880e94a6185f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxxciUyMGNvZGV8ZW58MHx8fHwxNzYyMjUzOTk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "qr code"
+    }
+  ]
 }
