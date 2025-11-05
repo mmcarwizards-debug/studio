@@ -87,10 +87,12 @@ export function Header() {
               <div className="flex flex-col h-full">
                 <div className="flex items-center justify-between">
                   <Logo />
-                  <Button variant="ghost" size="icon" onClick={() => setIsMobileMenuOpen(false)}>
-                    <X className="h-6 w-6" />
-                    <span className="sr-only">Close menu</span>
-                  </Button>
+                  <SheetTrigger asChild>
+                    <Button variant="ghost" size="icon">
+                      <X className="h-6 w-6" />
+                      <span className="sr-only">Close menu</span>
+                    </Button>
+                  </SheetTrigger>
                 </div>
                 <div className="mt-8 flex flex-col gap-2">
                   {NAV_LINKS.map((link) => (
@@ -138,7 +140,7 @@ export function Header() {
                 </div>
                 <div className="mt-auto">
                     <Button asChild className="w-full">
-                        <Link href={`https://wa.me/${CONTACT_INFO.whatsapp}`} target="_blank">Book Your Slot Now</Link>
+                        <Link href={`https://wa.me/${CONTACT_INFO.whatsapp}`} target="_blank" onClick={() => setIsMobileMenuOpen(false)}>Book Your Slot Now</Link>
                     </Button>
                 </div>
               </div>
