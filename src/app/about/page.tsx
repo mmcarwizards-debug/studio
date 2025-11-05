@@ -25,7 +25,7 @@ const galleryImages = [
 ];
 
 const personImage = {
-  imageUrl: "https://picsum.photos/seed/person/600/800",
+  imageUrl: "https://picsum.photos/seed/person/600/600",
   description: "A professional car detailer standing in a workshop.",
   imageHint: "car detailer person",
 };
@@ -41,14 +41,18 @@ export default function AboutPage() {
       </div>
 
       <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        <div className="relative aspect-[3/4] rounded-lg overflow-hidden shadow-lg">
-            <Image
-                src={personImage.imageUrl}
-                alt={personImage.description}
-                data-ai-hint={personImage.imageHint}
-                fill
-                className="object-cover"
-            />
+        <div className="flex justify-center">
+            <div className="relative w-64 h-64">
+                <Image
+                    src={personImage.imageUrl}
+                    alt={personImage.description}
+                    data-ai-hint={personImage.imageHint}
+                    width={256}
+                    height={256}
+                    className="object-cover rounded-full aspect-square"
+                />
+                <div className="absolute inset-0 rounded-full animate-glow-pulse" />
+            </div>
         </div>
         <div className="prose prose-invert lg:prose-xl max-w-none">
           <h2 className="font-headline text-2xl font-bold text-primary">Driven by Passion, Defined by Quality</h2>
