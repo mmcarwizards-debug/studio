@@ -123,6 +123,10 @@ export default function GalleryPage() {
        {selectedImage && (
         <Dialog open={!!selectedImage} onOpenChange={(open) => !open && handleCloseDialog()}>
           <DialogContent className="max-w-4xl h-[80vh] flex flex-col md:flex-row p-0">
+             <DialogHeader className="sr-only">
+                <DialogTitle>{selectedImage.imageHint}</DialogTitle>
+                <DialogDescription>{selectedImage.description}</DialogDescription>
+            </DialogHeader>
             <div className="w-full md:w-2/3 h-1/2 md:h-full relative">
               <Image
                 src={selectedImage.imageUrl}
@@ -132,12 +136,12 @@ export default function GalleryPage() {
               />
             </div>
             <div className="w-full md:w-1/3 p-6 flex flex-col justify-center space-y-4 overflow-y-auto">
-              <DialogHeader>
-                <DialogTitle className="text-2xl font-headline">{selectedImage.imageHint}</DialogTitle>
-                <DialogDescription className="text-base text-muted-foreground">
+              <div className="space-y-2">
+                <h2 className="text-2xl font-headline font-bold">{selectedImage.imageHint}</h2>
+                <p className="text-base text-muted-foreground">
                   {selectedImage.description}
-                </DialogDescription>
-              </DialogHeader>
+                </p>
+              </div>
               <div>
                 <h3 className="font-bold text-primary">Instructions</h3>
                 <p className="text-sm text-muted-foreground">This is an example instruction for this image.</p>

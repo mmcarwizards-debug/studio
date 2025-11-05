@@ -120,6 +120,10 @@ export default function CustomGraphicsPage() {
        {selectedImage && (
         <Dialog open={!!selectedImage} onOpenChange={(open) => !open && setSelectedImage(null)}>
           <DialogContent className="max-w-5xl h-[90vh] flex flex-col p-0">
+            <DialogHeader className="sr-only">
+                <DialogTitle>{selectedImage.imageHint}</DialogTitle>
+                <DialogDescription>{selectedImage.description}</DialogDescription>
+            </DialogHeader>
             <div className="w-full h-2/3 relative">
               <Image
                 src={selectedImage.imageUrl}
@@ -129,12 +133,12 @@ export default function CustomGraphicsPage() {
               />
             </div>
             <div className="w-full p-6 flex flex-col justify-center space-y-2 overflow-y-auto">
-              <DialogHeader>
-                <DialogTitle className="text-2xl font-headline">{selectedImage.imageHint}</DialogTitle>
-                <DialogDescription className="text-base text-muted-foreground">
+               <div className="space-y-2">
+                <h2 className="text-2xl font-headline font-bold">{selectedImage.imageHint}</h2>
+                <p className="text-base text-muted-foreground">
                   {selectedImage.description}
-                </DialogDescription>
-              </DialogHeader>
+                </p>
+              </div>
               <div>
                 <h3 className="font-bold text-primary mt-2">Instructions/Notes</h3>
                 <p className="text-sm text-muted-foreground">This image shows an example of {selectedImage.imageHint}. Vinyl graphics can be removed professionally without damaging the original paint.</p>
